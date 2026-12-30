@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111315">
+<title>Abraham García | Creative Studio</title>
+<style>
+:root{--bg:#f4d34f;--panel:#fff8df;--paper:#fff9e9;--ink:#171717;--muted:#6d6250;--lime:#ef3038;--line:rgba(25,20,15,.18);--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:13px;letter-spacing:.13em;font-weight:800}.brand span{color:var(--lime)}.navlinks{display:flex;gap:27px;color:#403a2e;font-size:12px}.navlinks a:hover{color:var(--lime)}.navcta{border:1px solid rgba(20,15,10,.45);padding:11px 16px;border-radius:30px;font-size:11px}
+.hero{min-height:680px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:30px;padding:70px 0 90px}.eyebrow{color:var(--lime);font-size:10px;letter-spacing:.22em;font-weight:800;text-transform:uppercase;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--lime)}h1{font-size:clamp(56px,8vw,108px);line-height:.88;letter-spacing:-.075em;margin:28px 0 24px;font-weight:800}h1 em{font-family:var(--serif);font-weight:400;color:var(--lime);letter-spacing:-.08em}.hero p{max-width:490px;color:#514a3c;line-height:1.8;font-size:15px}.actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 20px;border-radius:3px;background:#ef3038;color:#fff;font-weight:800;font-size:11px;letter-spacing:.06em}.btn.secondary{background:transparent;border:1px solid #555b58;color:#fff}.visual{height:500px;position:relative}.visual .poster{position:absolute;inset:28px 24px 22px 54px;background:#ef3038;color:#fff8e8;overflow:hidden;padding:28px;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(2deg)}.poster small{font-weight:800;letter-spacing:.15em;font-size:10px}.poster strong{font-size:clamp(65px,8vw,110px);line-height:.78;letter-spacing:-.09em}.poster strong span{font-family:var(--serif);font-style:italic;font-weight:400}.poster .posterfoot{display:flex;justify-content:space-between;font-size:9px;font-weight:800;letter-spacing:.1em}.orb{position:absolute;width:180px;height:180px;border-radius:50%;background:#ef3038;right:-8px;top:-5px;mix-blend-mode:normal}.orb:after{content:"";position:absolute;inset:22px;border:1px solid rgba(0,0,0,.4);border-radius:50%}.sideword{position:absolute;left:4px;bottom:0;writing-mode:vertical-rl;transform:rotate(180deg);font-size:9px;letter-spacing:.25em;color:#6c6048}
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;color:#30291f;font-size:10px;letter-spacing:.18em;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.ticker b{color:var(--lime)}
+section{padding:105px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}.kicker{font-size:10px;letter-spacing:.2em;color:var(--lime);font-weight:800}.sectionhead h2{font-size:clamp(38px,5vw,64px);letter-spacing:-.06em;line-height:.98;margin:15px 0 0}.sectionhead p{max-width:350px;color:#665d50;font-size:13px;line-height:1.7;margin:0}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.service{min-height:245px;padding:27px;background:var(--panel);border:1px solid rgba(30,20,10,.12);position:relative;transition:.25s}.service:hover{transform:translateY(-5px);border-color:#839d3a}.service .num{color:var(--lime);font-size:10px;letter-spacing:.1em}.service h3{font-size:20px;letter-spacing:-.04em;margin:48px 0 12px}.service p{font-size:12px;line-height:1.7;color:#665d50;margin:0}.arrow{position:absolute;right:25px;top:23px;color:#766b55;font-size:20px}
+.about{background:var(--paper);color:var(--ink)}.aboutgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:start}.about .kicker{color:#708b1c}.about h2{font-size:clamp(42px,5vw,66px);line-height:.98;letter-spacing:-.07em;margin:18px 0}.aboutcopy{font-family:var(--serif);font-size:25px;line-height:1.45;margin:0 0 22px}.abouttext{font-size:13px;line-height:1.9;color:#555b59;max-width:590px}.skills{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}.tag{border:1px solid #c8c9c0;border-radius:30px;padding:9px 13px;font-size:10px;color:#454a46}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:16px}.workcard{min-height:300px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}.workcard:nth-child(1){background:#ef3038;color:#fff8e8}.workcard:nth-child(2){background:#f7df83;color:#171717}.workcard:nth-child(3){background:#fff8df;color:#171717}.workcard:nth-child(4){background:#e92f38;color:#fff8e8}.workcard .label{font-size:9px;letter-spacing:.16em;font-weight:800}.workcard h3{font-size:clamp(34px,5vw,58px);line-height:.9;letter-spacing:-.07em;margin:0;max-width:80%}.workcard .desc{font-size:11px;max-width:280px;line-height:1.6}.workcard:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(0,0,0,.25);border-radius:50%;right:-35px;top:40px;box-shadow:0 0 0 20px rgba(0,0,0,.04),0 0 0 40px rgba(0,0,0,.03)}
+.process{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}.step{padding:25px 20px 0 0;border-right:1px solid var(--line);margin-right:20px}.step:last-child{border:0}.step b{color:var(--lime);font-size:11px}.step h3{font-size:17px;margin:24px 0 8px}.step p{font-size:11px;color:#665d50;line-height:1.7}
+.contact{background:#ef3038;color:#fff;padding:85px 0}.contact .kicker{color:#ffe58a}.contactrow{display:flex;justify-content:space-between;align-items:end;gap:30px}.contact h2{font-size:clamp(45px,7vw,86px);line-height:.9;letter-spacing:-.08em;margin:18px 0 0}.contact p{max-width:330px;font-size:13px;line-height:1.7}.contact .btn{background:#f4d34f;color:#171717;border:0}.contactdetails{display:flex;gap:35px;flex-wrap:wrap;margin-top:55px;padding-top:22px;border-top:1px solid rgba(0,0,0,.2);font-size:12px;font-weight:700}
+footer{padding:25px 0;display:flex;justify-content:space-between;color:#5e5548;font-size:10px;letter-spacing:.08em}
+
+.download{background:#fff8e9;color:#171717;padding:72px 0;border-top:1px solid rgba(20,15,10,.12)}
+.downloadrow{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.download .kicker{color:#d92732}.download h2{font-size:clamp(40px,5vw,62px);letter-spacing:-.07em;line-height:.95;margin:15px 0}.download p{max-width:420px;color:#655d50;font-size:13px;line-height:1.75}.download .btn{background:#ef3038;color:#fff8e8;white-space:nowrap}
+@media(max-width:650px){.downloadrow{display:block}.download .btn{margin-top:20px;white-space:normal}}
+
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:65px 0}.visual{height:390px;max-width:520px;width:100%;margin:auto}.sectionhead,.contactrow{display:block}.sectionhead p{margin-top:20px}.services{grid-template-columns:1fr 1fr}.aboutgrid{grid-template-columns:1fr;gap:25px}.process{grid-template-columns:1fr 1fr;row-gap:25px}.workcard{min-height:240px}}
+@media(max-width:520px){.wrap{width:calc(100% - 34px)}nav{height:65px}.hero{min-height:auto}.visual{height:330px}.visual .poster{inset:20px 12px 12px 38px}.orb{width:120px;height:120px}.services,.work{grid-template-columns:1fr}.service{min-height:205px}.service h3{margin-top:34px}section{padding:75px 0}.process{grid-template-columns:1fr 1fr}.step{margin-right:10px}.contactdetails{display:grid;gap:14px}footer{gap:12px;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="#">AG<span>✳</span> / CREATIVE STUDIO</a>
+  <div class="navlinks"><a href="#servicios">Servicios</a><a href="#perfil">Perfil</a><a href="#proyectos">Experiencia</a><a href="#portafolio-descarga">Portafolio PDF</a><a href="#contacto">Contacto</a></div>
+  <a class="navcta" href="#contacto">HABLEMOS ↗</a>
+</nav>
+<main>
+<section class="hero">
+ <div>
+  <div class="eyebrow">Diseño · Marketing · Audiovisual</div>
+  <h1>Ideas con<br><em>identidad.</em></h1>
+  <p>Creo experiencias visuales que hacen que las marcas se vean, se sientan y se recuerden. Diseño, contenido y comunicación con intención.</p>
+  <div class="actions"><a class="btn" href="#servicios">EXPLORAR SERVICIOS ↘</a><a class="btn secondary" href="#contacto">INICIAR UN PROYECTO ↗</a></div>
+ </div>
+ <div class="visual" aria-label="Composición gráfica de Creative Studio">
+  <div class="orb"></div><div class="sideword">CREATIVIDAD EN MOVIMIENTO — 2026</div>
+  <div class="poster"><small>ABRAHAM GARCÍA / CREATIVE STUDIO</small><strong>MAKE<br><span>it</span><br>MATTER.</strong><div class="posterfoot"><span>VISUAL THINKING</span><span>EST. 2023</span></div></div>
+ </div>
+</section>
+<div class="ticker"><span><b>01</b> BRANDING</span><span><b>02</b> DISEÑO GRÁFICO</span><span><b>03</b> CONTENIDO DIGITAL</span><span><b>04</b> PRODUCCIÓN AUDIOVISUAL</span><span><b>05</b> LANDING PAGES</span></div>
+<section id="servicios">
+ <div class="sectionhead"><div><div class="kicker">QUÉ HAGO / 01</div><h2>Servicios para<br>marcas que avanzan.</h2></div><p>Desde una idea inicial hasta una comunicación visual consistente. Soluciones creativas adaptadas a la personalidad y objetivos de cada proyecto.</p></div>
+ <div class="services">
+  <article class="service"><span class="num">01 / IDENTIDAD</span><span class="arrow">↗</span><h3>Branding & identidad visual</h3><p>Logotipos, sistemas visuales, paletas de color, tipografías y recursos para construir una marca reconocible.</p></article>
+  <article class="service"><span class="num">02 / DISEÑO</span><span class="arrow">↗</span><h3>Diseño gráfico & publicidad</h3><p>Flyers, anuncios, banners, lonas, piezas promocionales y comunicación visual para campañas.</p></article>
+  <article class="service"><span class="num">03 / DIGITAL</span><span class="arrow">↗</span><h3>Contenido para redes</h3><p>Publicaciones, carruseles, historias, creatividades digitales y adaptación de contenido por plataforma.</p></article>
+  <article class="service"><span class="num">04 / VIDEO</span><span class="arrow">↗</span><h3>Producción audiovisual</h3><p>Grabación, selección de tomas y edición de videos promocionales, reels y contenido de marca.</p></article>
+  <article class="service"><span class="num">05 / EDITORIAL</span><span class="arrow">↗</span><h3>Diseño editorial</h3><p>Brochures, revistas, catálogos, folletos, dossiers y presentaciones comerciales.</p></article>
+  <article class="service"><span class="num">06 / LOCACIÓN</span><span class="arrow">↗</span><h3>Fotografía & videografía</h3><p>Levantamiento de material fotográfico y audiovisual en destinos, espacios y proyectos.</p></article>
+  <article class="service"><span class="num">07 / WEB</span><span class="arrow">↗</span><h3>Landing pages</h3><p>Diseño de páginas de aterrizaje atractivas y adaptables a dispositivos móviles, enfocadas en presentar proyectos, captar prospectos y facilitar el contacto.</p></article>
+ </div>
+</section>
+</div>
+<section class="about" id="perfil"><div class="wrap aboutgrid">
+ <div><div class="kicker">EL PERFIL / 02</div><h2>Creatividad<br>con visión<br>comercial.</h2></div>
+ <div><p class="aboutcopy">“Cada marca tiene algo que contar. Mi trabajo es encontrar la forma visual de hacerlo memorable.”</p><p class="abouttext">Soy Abraham García, diseñador gráfico y profesional del marketing digital. He colaborado con marcas y proyectos, principalmente de los sectores inmobiliario y turístico, desarrollando identidades visuales, materiales publicitarios, contenido digital y producción audiovisual para medios impresos y plataformas digitales.</p><p class="abouttext">Combino criterio visual, atención al detalle y una visión práctica de comunicación para crear piezas atractivas, claras y alineadas con los objetivos de cada proyecto.</p>
+ <div class="skills"><span class="tag">Diseño gráfico</span><span class="tag">Branding</span><span class="tag">Marketing digital</span><span class="tag">Copywriting</span><span class="tag">Edición de video</span><span class="tag">Diseño editorial</span><span class="tag">Contenido digital</span></div></div>
+</div></section>
+<div class="wrap">
+<section id="proyectos">
+ <div class="sectionhead"><div><div class="kicker">EXPERIENCIA / 03</div><h2>Ideas llevadas<br>a diferentes mundos.</h2></div><p>Experiencia creativa en proyectos inmobiliarios, turísticos, comerciales y de consumo.</p></div>
+ <div class="work">
+  <article class="workcard"><span class="label">01 / REAL ESTATE</span><h3>Espacios<br>para vivir.</h3><span class="desc">Identidad, materiales comerciales y contenido visual para proyectos inmobiliarios.</span></article>
+  <article class="workcard"><span class="label">02 / DESTINOS</span><h3>Historias<br>de lugar.</h3><span class="desc">Comunicación visual y contenido para marcas vinculadas al turismo y la hospitalidad.</span></article>
+  <article class="workcard"><span class="label">03 / BRAND IDENTITY</span><h3>Marcas<br>con carácter.</h3><span class="desc">Desarrollo y aplicación de identidad visual en diferentes puntos de contacto.</span></article>
+  <article class="workcard"><span class="label">04 / CAMPAIGNS</span><h3>Contenido<br>que conecta.</h3><span class="desc">Piezas gráficas y audiovisuales para campañas y comunicación digital.</span></article>
+ </div>
+ <p style="color:#665d50;font-size:11px;line-height:1.7;margin-top:18px">Marcas y proyectos: Mantus Tulum, Mantus Riviera, Mayahual La Joya del Caribe, Solara, Grand Mayahual La Reserve y Zama Bacalar.</p>
+</section>
+<section>
+ <div class="sectionhead"><div><div class="kicker">METODOLOGÍA / 04</div><h2>Del concepto<br>a la entrega.</h2></div><p>Un proceso claro para mantener el enfoque, cuidar los detalles y avanzar con intención.</p></div>
+ <div class="process">
+  <div class="step"><b>01 — DESCUBRIR</b><h3>Escuchar</h3><p>Entender la marca, el público y el objetivo del proyecto.</p></div>
+  <div class="step"><b>02 — DEFINIR</b><h3>Proponer</h3><p>Establecer concepto, dirección visual y alcance de trabajo.</p></div>
+  <div class="step"><b>03 — CREAR</b><h3>Desarrollar</h3><p>Diseñar, producir y revisar cada pieza con atención al detalle.</p></div>
+  <div class="step"><b>04 — ENTREGAR</b><h3>Concretar</h3><p>Preparar y entregar los archivos finales acordados.</p></div>
+ </div>
+</section>
+</div>
+
+<section class="download" id="portafolio-descarga"><div class="wrap downloadrow">
+ <div><div class="kicker">MI TRABAJO / PORTAFOLIO</div><h2>Conoce lo que<br>puedo crear.</h2><p>Descarga una selección de proyectos, diseños e identidades visuales desarrollados para distintas marcas.</p></div>
+ <a class="btn" href="Portafolio_Abraham_Garcia.pdf" download>DESCARGAR PORTAFOLIO PDF ↓</a>
+</div></section>
+<section class="contact" id="contacto"><div class="wrap">
+ <div class="contactrow"><div><div class="kicker">¿TIENES UN PROYECTO?</div><h2>Hagamos algo<br>que destaque.</h2></div><div><p>Cuéntame qué quieres comunicar. Estoy listo para ayudarte a convertir tu idea en una experiencia visual con personalidad.</p><a class="btn" href="https://wa.me/529987684125?text=Hola%20Abraham%2C%20vi%20tu%20Creative%20Studio%20y%20me%20gustar%C3%ADa%20platicar%20sobre%20un%20proyecto." target="_blank" rel="noopener">ESCRÍBEME POR WHATSAPP ↗</a></div></div>
+ <div class="contactdetails"><span>✉ chekugarciatorres@gmail.com</span><span>☎ +52 998 768 4125</span><span>IDIOMAS: ESPAÑOL / INGLÉS INTERMEDIO</span></div>
+</div></section>
+</main>
+<div class="wrap"><footer><span>© 2026 ABRAHAM GARCÍA / CREATIVE STUDIO</span><span>DISEÑO CON INTENCIÓN. COMUNICACIÓN CON IDENTIDAD.</span></footer></div>
+</body></html>
